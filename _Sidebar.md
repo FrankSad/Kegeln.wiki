@@ -1,0 +1,9 @@
+BLK
+ABI
+SLK
+SK
+MSH
+HZ
+MD
+HAL
+BÖ
